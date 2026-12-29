@@ -49,7 +49,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          # Pinned: newer releases removed APIs that the PaperMod theme still uses
+          hugo-version: '0.163.1'
           extended: true
       - name: Build with Hugo
         run: hugo --minify
