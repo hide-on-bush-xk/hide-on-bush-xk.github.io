@@ -1,18 +1,18 @@
 
 ---
 title: "Autonomous AI Agent for Network Energy Efficiency"
-description: "An intelligent agent driven by time-series prediction and FastAPI backend to optimize power consumption in simulated network environments."
+description: "A GenAI-driven agent combining generative AI, deep reinforcement learning, and time-series prediction with a FastAPI backend to optimize power consumption in simulated network environments."
 date: 2026-02-15
 draft: false
-tags: ["AI Agent", "Deep Reinforcement Learning", "FastAPI", "Python", "Time-Series Prediction"]
+tags: ["AI Agent", "Generative AI", "Deep Reinforcement Learning", "FastAPI", "Python", "Time-Series Prediction"]
 showToc: false
 ---
 **Role:** Core Developer & Algorithm Engineer
-**Tech Stack:** Python, FastAPI, Deep Reinforcement Learning (DRL), Docker, MariaDB
+**Tech Stack:** Python, FastAPI, Generative AI, Deep Reinforcement Learning (DRL), Docker, MariaDB
 
 ### System Architecture & Objective
 
-Developed an autonomous AI agent designed to optimize the energy efficiency of large-scale wireless communication systems. The core objective was to formulate power consumption minimization as a Markov Decision Process (MDP) and solve it using advanced Reinforcement Learning algorithms within a strictly software-simulated environment.
+Developed a GenAI-driven autonomous agent, combining generative AI with deep reinforcement learning, to optimize the energy efficiency of large-scale wireless communication systems. The core objective was to formulate power consumption minimization as a Markov Decision Process (MDP) and solve it using advanced Reinforcement Learning algorithms within a strictly software-simulated environment.
 
 ### Core Technical Contributions
 
